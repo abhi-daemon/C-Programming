@@ -5,11 +5,14 @@ int main(){
     printf("Enter number of element:");
     scanf("%d",&n);
     const int m=n;
-    int large=-9999,num[m],index=0;
+    int large,num[m],index=0;
     printf("Enter the numbers-\n");
     for(int i=0;i<m;i++){
         scanf("%d",&num[i]);
-        if(num[i]>large){
+    }
+    large=num[0];
+    for(int i=0; i<m; i++){
+         if(num[i]>large){
             large=num[i];
             index=i;
         }

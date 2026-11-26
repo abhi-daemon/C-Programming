@@ -22,6 +22,7 @@ int main(){
             -Deletion                 -Merging
             -Search                   -Sorting
 
-            *Traversal 2-10;
+            *Traversal 2-10;         *Insertion 11-12;
+            *Deletion 
 
 */
